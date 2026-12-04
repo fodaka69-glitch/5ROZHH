@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8fb">
+  <title>Our Little Story ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="story-page">
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="brand-heart">♥</span> حكايتنا</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#letter">رسالة</a><a href="#counter">عدادنا</a><a href="#memories">صورنا</a><a href="#timeline">حكايتنا</a><a href="#chat">شاتنا</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="hero-sparkle sparkle-a">✦</div><div class="hero-sparkle sparkle-b">✧</div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">A STORY WRITTEN BY TWO HEARTS</span>
+        <div class="hero-heart">♥</div>
+        <h1>حكايتنا لسه<br><em>ليها فصول حلوة</em></h1>
+        <p>مش كل الحكايات بتكون مثالية، بس في حكايات بتستاهل نحافظ على ذكرياتها ونحاول نفهم بعض أكتر.</p>
+        <a class="scroll-cue" href="#letter">انزلي شوفي حكايتنا <span>↓</span></a>
+      </div>
+      <div class="hero-flower flower-one">✿</div><div class="hero-flower flower-two">❀</div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal"><span class="section-kicker">A LETTER FROM MY HEART</span><h2>كلمتين من قلبي</h2><p>يمكن الكلام مش هيصلّح كل حاجة، بس لازم أقوله.</p></div>
+      <article class="love-letter reveal">
+        <span class="letter-stamp">♥</span>
+        <p>عارف إن مش كل حاجة كانت مثالية، ويمكن في لحظات ماعرفتش أوصلّك فيها اللي جوايا. أنا آسف على أي وقت زعلتك فيه.</p>
+        <p>مش عامل الصفحة دي عشان أضغط عليكي أو أطلب منك تنسي أي حاجة، لكن عشان أفكرك إن اللي بينا كان مهم عندي ولسه نفسي أتعلم من اللي حصل وأكون أحسن.</p>
+        <p>لو في فرصة نتكلم ونفهم بعض بهدوء، أنا موجود وهسمعك. ❤️</p>
+        <div class="letter-signature">من قلبي ليكي <span>♥</span></div>
+      </article>
+    </section>
+
+    <section class="section counter-section" id="counter">
+      <div class="section-heading reveal"><span class="section-kicker">TIME FLIES, MEMORIES STAY</span><h2>من يوم ما بدأت حكايتنا</h2><p>كل ثانية عدّت جزء من حكايتنا.</p></div>
+      <div class="counter-grid reveal">
+        <div class="counter-card"><strong id="days">0</strong><span>يوم</span></div>
+        <div class="counter-card"><strong id="hours">00</strong><span>ساعة</span></div>
+        <div class="counter-card"><strong id="minutes">00</strong><span>دقيقة</span></div>
+        <div class="counter-card"><strong id="seconds">00</strong><span>ثانية</span></div>
+      </div>
+      <p class="date-caption">بداية حكايتنا: <b id="startDateLabel"></b></p>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal"><span class="section-kicker">LITTLE MOMENTS, BIG FEELINGS</span><h2>صور وذكريات</h2><p>كل صورة ليها حكاية، وكل حكاية ليها مكان.</p></div>
+      <div class="photo-grid">
+        <!-- حط صورك داخل مجلد images واكتب أسماءها هنا. لا يوجد رفع صور من داخل الموقع. -->
+        <figure class="polaroid reveal" style="--tilt:-3deg"><button class="photo-open" data-full="images/photo1.jpg"><img src="img/img4.jpg" alt="ذكرى ١"><span class="photo-caption">صوره تجمعنا</span></button></figure>
+        <figure class="polaroid reveal" style="--tilt:2deg"><button class="photo-open" data-full="images/photo2.jpg"><img src="img/img3.jpg" alt="ذكرى ٢"><span class="photo-caption">ضحكتك الحلوة</span></button></figure>
+        <figure class="polaroid reveal" style="--tilt:-2deg"><button class="photo-open" data-full="images/photo3.jpg"><img src="img/img2.jpg" alt="ذكرى ٣"><span class="photo-caption">يوم مش عادي</span></button></figure>
+        <figure class="polaroid reveal" style="--tilt:3deg"><button class="photo-open" data-full="images/photo4.jpg"><img src="img/img1.jpg" alt="ذكرى ٤"><span class="photo-caption">صوره بحبها</span></button></figure>
+      </div> <!--
+        <p class="edit-note">لإضافة صورك: انسخ بطاقة صورة في كود story.html وغيّر اسم الملف والوصف.</p>
+        -->
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading reveal"><span class="section-kicker">OUR CHAPTERS</span><h2>فصول من حكايتنا</h2><p>اكتب أهم المحطات اللي مش عايز تنساها.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-dot">♥</span><div class="timeline-card"><small>البداية</small><h3>أول مرة اتكلمنا 2/9/2024</h3><p>لي؟.</p><p>كل مفتكرها اضحك هو اي الي لي بجد معرفش دماغي كانت فين وانا بقولها بس نفعت الحمدالله وطبعا مش محتاج احكيلك ع الي حصل اليوم ده اليل كلو والكول الي عمري ما انساه</p></div></article>
+        <article class="timeline-item reveal"><span class="timeline-dot">♥</span><div class="timeline-card"><small>ذكرى مميزة</small><h3>أول صورة لينا</h3><p>الصوره الي متصوراها وحاطه صورتي خلفيه فونك بجد بدمنها بتحسسني اننا قريبين لبعض برغم المسافات الي بينا\هجيلك قريب ونتصور ونعمل احلا ذكريات مع بعض زي ما كنتي بتتمني.</p></div></article>
+        <article class="timeline-item reveal"><span class="timeline-dot">♥</span><div class="timeline-card"><small>يوم جميل</small><h3>أجمل يوم</h3><p>اليوم الي عرفتك في نفسي يتكرر تاني واعيشه بنفس تفاصيله معاكي ونفس احساس اول كول واول همسه من نفسك ف الكول ادفع نص عمري واليوم ده يتكرر تاني .</p></div></article>
+      </div>
+    </section>
+
+    <section class="section chat-section" id="chat">
+      <div class="section-heading reveal"><span class="section-kicker">WORDS WE KEEP</span><h2>من شاتنا</h2><p>رسائل بسيطة ليها ذكرى خاصة.</p></div>
+      <div class="chat-window reveal">
+        <div class="chat-date">يوم من أيامنا ❤️</div>
+        <div class="chat-bubble theirs"><img height="200" src="img/img7.jpg"> <time>10:42 PM</time></div>
+        <div class="chat-bubble mine"> <img height="200" src="img/img8.jpg"><time>10:44 PM</time></div>
+        <div class="chat-bubble theirs"><img height="200" src="img/img8.jpg"><time>10:45 PM</time></div>
+      </div> 
+      <!--
+        <p class="edit-note">استخدم نصوص الرسائل يدويًا أو صور screenshots تملك حق مشاركتها، ولا يتم سحب محادثات واتساب تلقائيًا.</p>
+        -->
+    </section>
+
+    <section class="final-section">
+      <div class="final-flower">✿</div>
+      <span class="section-kicker">ONE MORE CHAPTER?</span>
+      <h2>نكتب فصل جديد؟ <span>♥</span></h2>
+      <p>مش لازم ننسى اللي فات، المهم نفهمه ونختار نعمل إيه بعده.</p>
+      <div class="final-actions"><button class="btn btn-primary" id="yesButton">نجرب من جديد ❤️</button><button class="btn btn-light" id="timeButton">محتاجة وقت</button></div>
+      <div class="final-response" id="finalResponse" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>صُنعت بكل الحب، عشان حكايتنا ♥</footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="closeLightbox" aria-label="إغلاق">×</button><img id="lightboxImage" src="" alt="صورة مكبرة"></div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="story.js"></script>
+</body>
+</html>
